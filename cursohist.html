@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Libras e Cultura Surda: História e Identidade — Saber Libras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="cursohistcss.css">
+</head>
+
+<body>
+
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="logo" href="saber-libras.html">
+        <img src="logo-saber-libras.png" width="40" height="40">
+        Saber Libras
+      </a>
+      <div class="nav-cta" style="display:flex;gap:12px;align-items:center;">
+        <a class="btn btn-ghost-dark" href="login.html">Entrar</a>
+        <a class="btn btn-ghost-dark" href="catalogo.html">Ver catálogo</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap back-row">
+    <a class="back-link" href="catalogo.html">← Voltar para o catálogo</a>
+  </div>
+
+  <div id="courseContent">
+    <div class="wrap">
+      <div class="course-hero" id="courseHero">
+        <span class="tag" id="courseTag"></span>
+        <h1 id="courseTitle"></h1>
+        <p id="courseDesc"></p>
+        <div class="hero-meta" id="courseMeta"></div>
+      </div>
+    </div>
+
+    <div class="wrap content-grid">
+      <div>
+        <div class="block">
+          <h4 class="subhead">Sobre o curso</h4>
+          <p id="courseLong"></p>
+        </div>
+        <div class="block">
+          <h4 class="subhead">O que você vai aprender</h4>
+          <ul class="syllabus" id="courseSyllabus"></ul>
+        </div>
+        <div class="block">
+          <h4 class="subhead">Aulas em vídeo</h4>
+          <ul class="video-list" id="courseVideos"></ul>
+        </div>
+      </div>
+
+      <div>
+        <div class="side-card">
+          <div class="instr-row">
+            <div class="avatar" id="instrAvatar"></div>
+            <div>
+              <b id="instrName"></b>
+              <span id="instrRole"></span>
+            </div>
+          </div>
+          <p class="bio" id="instrBio"></p>
+        </div>
+
+        <div class="side-card enroll-card">
+          <h4>Este curso inclui</h4>
+          <ul>
+            <li>Aulas 100% online, no seu ritmo</li>
+            <li>Certificado de conclusão</li>
+            <li>Materiais de apoio para download</li>
+            <li>Acesso à comunidade Saber Libras</li>
+          </ul>
+          <button class="btn btn-primary" onclick="this.textContent='Matrícula recebida ✓'">Matricular-se</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="notFound" class="wrap">
+    <h2>Curso não encontrado</h2>
+    <p>Talvez o link esteja incompleto ou o curso não exista mais no catálogo.</p>
+    <a class="btn btn-primary" href="catalogo.html">Ver todos os cursos</a>
+  </div>
+
+  <div class="video-modal-overlay" id="videoModal">
+    <div class="video-modal">
+      <div class="video-player-wrap" id="videoPlayerWrap"></div>
+      <div class="video-modal-head">
+        <div>
+          <b id="videoModalTitle"></b>
+          <span id="videoModalDuration"></span>
+        </div>
+        <button class="video-modal-close" onclick="closeVideo()" aria-label="Fechar">✕</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="wrap">© 2026 Saber Libras. Site conceitual, criado para fins do trabalho integrador.</div>
+  </footer>
+
+  <script src="cursohistjs.js"></script>
+
+</body>
+
+</html>

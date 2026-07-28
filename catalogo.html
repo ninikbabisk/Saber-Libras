@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Libras — Saber Libras</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="catalogocss.css">
+</head>
+
+<body>
+
+    <header class="nav">
+        <div class="wrap nav-inner">
+            <a class="logo" href="saber-libras.html">
+                <img src="logo-saber-libras.png" width="40" height="40">
+                Saber Libras
+            </a>
+            <nav class="nav-links" id="navLinks">
+                <a class="current" href="catalogo.html">Cursos</a>
+                <a href="site.html#metodologia">Metodologia</a>
+                <a href="site.html#educadores">Educadores</a>
+                <a href="site.html#empresas">Para empresas</a>
+                <a href="site.html#depoimentos">Depoimentos</a>
+            </nav>
+            <div class="nav-cta">
+                <a class="btn btn-ghost-dark" href="login.html">Entrar</a>
+                <a class="btn btn-primary" href="#catalogo">Ver cursos</a>
+                <button class="burger" id="burgerBtn" aria-label="Abrir menu">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="wrap">
+            <a class="back-link" href="site.html">← Voltar para a página inicial</a>
+            <span class="eyebrow">Explore tudo</span>
+            <h1>Tudo sobre Libras em um só lugar</h1>
+            <p>Busque por tema ou filtre por categoria para explorar cada uma das frentes do Saber Libras.</p>
+        </div>
+    </section>
+
+    <div class="toolbar" id="catalogo">
+        <div class="wrap toolbar-inner">
+            <div class="search-box">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <circle cx="11" cy="11" r="7" />
+                    <path d="M21 21l-4.3-4.3" />
+                </svg>
+                <input type="text" id="searchInput" placeholder="Buscar curso por nome ou tema...">
+            </div>
+            <div class="filters" id="filterPills">
+                <button class="pill active" data-cat="todos">Todos</button>
+                <button class="pill" data-cat="Fundamentos">Fundamentos</button>
+                <button class="pill" data-cat="Cultura Surda">Cultura Surda</button>
+                <button class="pill" data-cat="Prática">Prática</button>
+                <button class="pill" data-cat="Interativo">Interativo</button>
+                <button class="pill" data-cat="Referência">Referência</button>
+                <button class="pill" data-cat="Links úteis">Links úteis</button>
+            </div>
+        </div>
+    </div>
+    
+
+    <div class="wrap">
+        <p class="results-count" id="resultsCount"></p>
+    </div>
+
+    <div class="wrap">
+        <div class="courses-grid" id="coursesGrid"></div>
+        <div class="empty-state" id="emptyState">
+            <h3>Nenhum resultado encontrado</h3>
+            <p>Tente buscar por outro termo ou escolher outra categoria.</p>
+        </div>
+    </div>
+
+    <footer>
+        <div class="wrap">© 2026 Saber Libras. Site conceitual, criado para fins do trabalho integrador.</div>
+    </footer>
+
+    <script src="catalogojs.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saber Libras — Cursos de Libras online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="sitecss.css">
+</head>
+
+<body>
+    <!--logo-->
+    <header class="nav">
+        <div class="wrap nav-inner">
+            <div class="logo">
+                <img src="logo-saber-libras.png" width="40" height="40">
+                <p>Saber Libras</p>
+            </div>
+            <!--menu de navegação-->
+            <nav class="nav-links" id="navLinks">
+                <a href="#cursos">Cursos</a>
+                <a href="#metodologia">Metodologia</a>
+                <a href="#educadores">Educadores</a>
+                <a href="#empresas">Para empresas</a>
+                <a href="#depoimentos">Depoimentos</a>
+            </nav>
+            <div class="nav-cta">
+                <a class="btn btn-ghost-dark" href="login.html">Entrar</a>
+                <a class="btn btn-primary" href="catalogo.html">Começar agora</a>
+                <button class="burger" id="burgerBtn" aria-label="Abrir menu">☰</button>
+            </div>
+        </div>
+    </header>
+    <!--hero-->
+    <section class="hero">
+        <div class="wrap hero-inner">
+            <div>
+                <span class="eyebrow">Libras para o dia a dia, com professores surdos</span>
+                <h1>Uma língua se<br>aprende com as<br><em>mãos</em> e os olhos.</h1>
+                <p class="lede">Site informativo de Libras — da história ao alfabeto manual — com
+                    professores surdos e ouvintes, para pessoas, escolas e empresas.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="catalogo.html">Ver todos os cursos</a>
+                    <a class="btn btn-ghost-dark" href="#empresas">Sou empresa / escola</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat"><b>6</b><span>Tipos de aprendizagem</span></div>
+                    <div class="stat"><b>1</b><span>Profissional especializada</span></div>
+                    <div class="stat"><b>4.9/5</b><span>Avaliação média</span></div>
+                </div>
+            </div>
+            <div class="hero-art">
+                <img src="logo-saber-libras.png" width="400" height="400">
+            </div>
+        </div>
+    </section>
+    <!--importancia das libras-->
+    <section class="importance" style="background:#fff;">
+        <div class="wrap importance-grid">
+            <div>
+                <span class="eyebrow" style="color:var(--terracotta);display:block;margin-bottom:14px;">Por que isso
+                    importa</span>
+                <h2>A importância da Libras</h2>
+                <p>A Libras (Língua Brasileira de Sinais) é reconhecida oficialmente desde 2002, pela Lei 10.436, e
+                    regulamentada pelo Decreto 5.626/2005. Não é uma tradução do português — é uma língua completa, com
+                    gramática, estrutura e expressões próprias.</p>
+                <p>Para milhões de pessoas surdas no Brasil, a Libras é a principal forma de acesso à educação, à saúde,
+                    ao trabalho e à vida em sociedade. Cada pessoa que aprende Libras é uma barreira de comunicação a
+                    menos entre a comunidade surda e o resto do país.</p>
+                <a class="btn btn-primary" href="catalogo.html">Comece a aprender agora</a>
+            </div>
+            <div class="importance-stats">
+                <div class="imp-stat">
+                    <b>10 mi+</b>
+                    <span>brasileiros com algum grau de deficiência auditiva (IBGE)</span>
+                </div>
+                <div class="imp-stat">
+                    <b>2,3 mi</b>
+                    <span>pessoas surdas no Brasil, segundo o Censo 2022</span>
+                </div>
+                <div class="imp-stat">
+                    <b>2002</b>
+                    <span>ano em que a Libras virou língua oficial (Lei 10.436)</span>
+                </div>
+                <div class="imp-stat">
+                    <b>&lt;1%</b>
+                    <span>da população brasileira sabe se comunicar em Libras</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!--cursos-->
+    <section id="cursos" style="background:var(--bg-dark-2);">
+        <div class="wrap">
+            <div class="section-head" style="color:var(--cream);">
+                <div>
+                    <span class="eyebrow" style="color:var(--gold);">Explore</span>
+                    <h2 style="color:var(--cream);">Tudo o que você precisa para começar</h2>
+                </div>
+                <p style="color:rgba(255,255,255,0.7);">Seis frentes para entender, praticar e levar a Libras adiante —
+                    mesmo antes de fazer um curso completo.</p>
+            </div>
+
+            <div class="courses-grid">
+
+                <div class="course-card" tabindex="0" role="link"
+                    onclick="window.location.href='curso-oqlibras.html?c=alfabeto-libras'"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.location.href='curso.html?c=alfabeto-libras';}">
+                    <div class="course-thumb" style="background:linear-gradient(135deg,#2D7DD2,#1B4F8C);">
+                        <span class="tag">Fundamentos</span>
+                    </div>
+                    <div class="course-body">
+                        <h3>O que é Libras?</h3>
+                        <p>A Língua Brasileira de Sinais, sua história e o processo que levou ao seu reconhecimento como
+                            língua oficial da comunidade surda.</p>
+                        <div class="course-meta"><span>Leitura rápida</span><span>Iniciante</span></div>
+                    </div>
+                </div>
+
+                <div class="course-card" tabindex="0" role="link"
+                    onclick="window.location.href='cursohist.html?c=cultura-surda'"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.location.href='curso.html?c=cultura-surda';}">
+                    <div class="course-thumb" style="background :linear-gradient(135deg,#FFC93C,#C98A12);">
+                        <span class="tag">Cultura Surda</span>
+                    </div>
+                    <div class="course-body">
+                        <h3>Comunidade surda</h3>
+                        <p>Cultura, identidade, desafios do dia a dia e os direitos garantidos por lei às pessoas surdas
+                            no Brasil.</p>
+                        <div class="course-meta"><span>Leitura rápida</span><span>Iniciante</span></div>
+                    </div>
+                </div>
+
+                <div class="course-card" tabindex="0" role="link"
+                    onclick="window.location.href='curso-alfa.html?c=alfabeto-libras'"
+                    onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();window.location.href='curso.html?c=alfabeto-libras';}">
+                    <div class="course-thumb" style="background:linear-gradient(135deg,#2B8CD6,#155A8A);">
+                        <span class="tag">Prática</span>
+                    </div>
+                    <div class="course-body">
+                        <h3>Aprenda Libras</h3>
+                        <p>Alfabeto manual, números, saudações e sinais básicos para dar os primeiros passos hoje mesmo.
+                        </p>
+                        <div class="signs-row">
+                            <div class="sign-chip">
+                                <svg width="36" height="36" viewBox="0 0 40 40">
+                                    <circle cx="20" cy="20" r="19" fill="#EAF4FF" />
+                                    <path d="M20 30V16" stroke="#2D7DD2" stroke-width="2.4" stroke-linecap="round" />
+                                    <path d="M20 16c0 0 -5 -2 -6 -8" stroke="#2D7DD2" stroke-width="2.4"
+                                        stroke-linecap="round" fill="none" />
+                                    <path d="M20 16c0 0 -1.5 -4 -1.5 -9" stroke="#2D7DD2" stroke-width="2.4"
+                                        stroke-linecap="round" fill="none" />
+                                    <path d="M20 16c0 0 1.5 -4 1.5 -9" stroke="#2D7DD2" stroke-width="2.4"
+                                        stroke-linecap="round" fill="none" />
+                                    <path d="M20 16c0 0 5 -2 6 -8" stroke="#2D7DD2" stroke-width="2.4"
+                                        stroke-linecap="round" fill="none" />
+                                </svg>
+                                <span>Oi</span>
+                            </div>
+                            <div class="sign-chip">
+                                <svg width="36" height="36" viewBox="0 0 40 40">
+                                    <circle cx="20" cy="20" r="19" fill="#EAF4FF" />
+                                    <path d="M20 30V18" stroke="#2B8CD6" stroke-width="2.4" stroke-linecap="round" />
+                                    <circle cx="20" cy="14" r="4.5" fill="none" stroke="#2B8CD6" stroke-width="2.4" />
+                                </svg>
+                                <span>Obrigado</span>
+                            </div>
+                            <div class="sign-chip">
+                                <svg width="36" height="36" viewBox="0 0 40 40">
+                                    <circle cx="20" cy="20" r="19" fill="#EAF4FF" /><text x="20" y="26"
+                                        font-family="Space Mono, monospace" font-size="18" font-weight="700"
+                                        text-anchor="middle" fill="#FFC93C" stroke="#C98A12" stroke-width="0.5">A</text>
+                                </svg>
+                                <span>Letra A</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" style="cursor:default;">
+                    <div class="course-thumb" style="background:linear-gradient(135deg,#1B4F8C,#4A6079);">
+                        <span class="tag">Interativo</span>
+                    </div>
+                    <div class="course-body" id="quiz">
+                        <h3>Quiz interativo</h3>
+                        <p>Teste o que você já sabe sobre Libras com estas 4 perguntas rápidas.</p>
+                        <div class="quiz-card" style="border:none;padding:0;margin:6px 0 0;">
+                            <div class="quiz-progress" id="quizProgress">Pergunta 1 de 4</div>
+                            <div class="quiz-question" id="quizQuestion"></div>
+                            <div class="quiz-options" id="quizOptions"></div>
+                            <div class="quiz-result" id="quizResult">
+                                <h3 id="quizScoreTitle"></h3>
+                                <p id="quizScoreText"></p>
+                                <button class="btn btn-primary" onclick="restartQuiz()">Tentar novamente</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" style="cursor:default;">
+                    <div class="course-thumb" style="background:linear-gradient(135deg,#2B8CD6,#FFC93C);">
+                        <span class="tag">Referência</span>
+                    </div>
+                    <div class="course-body">
+                        <h3>Glossário</h3>
+                        <p>Principais termos relacionados à Libras, inclusão e acessibilidade.</p>
+                        <div class="glossary-grid" style="grid-template-columns:1fr;gap:12px;margin-top:4px;">
+                            <div class="gloss-item"><b>Libras</b><span>Língua Brasileira de Sinais, língua
+                                    visual-espacial usada pela comunidade surda no Brasil.</span></div>
+                            <div class="gloss-item"><b>Datilologia</b><span>Soletração de palavras usando o alfabeto
+                                    manual, letra por letra.</span></div>
+                            <div class="gloss-item"><b>Intérprete de Libras</b><span>Profissional que traduz entre a
+                                    língua falada e a Libras em tempo real.</span></div>
+                            <div class="gloss-item" style="border-bottom:none;"><b>Libras tátil</b><span>Variação da
+                                    Libras usada para se comunicar com pessoas surdocegas, feita por contato das
+                                    mãos.</span></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="course-card" style="cursor:default;">
+                    <div class="course-thumb" style="background:linear-gradient(135deg,#2D7DD2,#FFC93C);">
+                        <span class="tag">Links úteis</span>
+                    </div>
+                    <div class="course-body">
+                        <h3>Recursos</h3>
+                        <p>Links úteis para continuar aprendendo fora do Saber Libras.</p>
+                        <div class="resources-grid" style="grid-template-columns:1fr;gap:10px;margin-top:4px;">
+                            <div class="resource-item">
+                                <div><b>Dicionário de Libras online</b><span>Consulta de sinais por palavra</span></div>
+                                <a class="res-btn" href="#">Acessar →</a>
+                            </div>
+                            <div class="resource-item">
+                                <div><b>Aplicativos de tradução</b><span>Ferramentas de apoio à comunicação</span></div>
+                                <a class="res-btn" href="#">Acessar →</a>
+                            </div>
+                            <div class="resource-item">
+                                <div><b>Cursos completos</b><span>Todo o catálogo do Saber Libras</span></div>
+                                <a class="res-btn" href="catalogo.html">Acessar →</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div style="text-align:center;margin-top:44px;">
+                <a class="btn btn-ghost-dark" href="catalogo.html">Ver os 6 guias do catálogo</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Por que aqui</span>
+                    <h2>Formação que não termina no certificado</h2>
+                </div>
+                <p>Construímos cada curso com professores surdos, prática constante e acompanhamento real de evolução.
+                </p>
+            </div>
+            <div class="feat-grid">
+                <div class="feat">
+                    <span class="num">01</span>
+                    <h4>Professores surdos e ouvintes</h4>
+                    <p>Parte do corpo docente é formada por pessoas surdas, fluentes nativas em Libras.</p>
+                </div>
+                <div class="feat">
+                    <span class="num">02</span>
+                    <h4>Prática, não só vocabulário</h4>
+                    <p>Diálogos, vídeos e devolutivas reais sobre a sua expressão em Libras.</p>
+                </div>
+                <div class="feat">
+                    <span class="num">03</span>
+                    <h4>Comunidade viva</h4>
+                    <p>Rodas de conversa e encontros ao vivo para praticar com outros alunos e surdos.</p>
+                </div>
+                <div class="feat">
+                    <span class="num">04</span>
+                    <h4>Feito para o Brasil</h4>
+                    <p>Conteúdo alinhado à variação regional e à cultura surda brasileira.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metodologia">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Metodologia</span>
+                    <h2>Uma jornada em quatro etapas</h2>
+                </div>
+                <p>O mesmo percurso em todo curso, adaptado ao seu nível e ao seu objetivo com a língua.</p>
+            </div>
+            <div class="timeline">
+                <div class="tl-step">
+                    <span class="tl-num">01</span>
+                    <h4>Diagnóstico</h4>
+                    <p>Mapeamos seu nível de partida e o motivo pelo qual você quer aprender Libras.</p>
+                </div>
+                <div class="tl-step">
+                    <span class="tl-num">02</span>
+                    <h4>Fundamentos</h4>
+                    <p>Alfabeto manual, expressões faciais gramaticais e estrutura da língua.</p>
+                </div>
+                <div class="tl-step">
+                    <span class="tl-num">03</span>
+                    <h4>Prática guiada</h4>
+                    <p>Diálogos, vídeos e devolutivas sobre a sua expressão em Libras.</p>
+                </div>
+                <div class="tl-step">
+                    <span class="tl-num">04</span>
+                    <h4>Comunidade e imersão</h4>
+                    <p>Encontros ao vivo para praticar com outros alunos e pessoas surdas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="depoimentos" style="background:var(--cream-soft);">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Depoimentos</span>
+                    <h2>Quem já estudou conta como foi</h2>
+                </div>
+            </div>
+            <div class="testi-grid">
+                <div class="testi">
+                    <p class="quote">"Depois do curso, consigo atender clientes surdos na loja sem depender de
+                        intérprete."</p>
+                    <div class="testi-who">
+                        <div class="avatar" style="background:#2D7DD2;width:40px;height:40px;">JM</div>
+                        <div><b>Juliana Matos</b><span>Atendente</span></div>
+                    </div>
+                </div>
+                <div class="testi">
+                    <p class="quote">"Finalmente entendi que Libras tem gramática própria, não é português sinalizado."
+                    </p>
+                    <div class="testi-who">
+                        <div class="avatar" style="background:#2B8CD6;width:40px;height:40px;">BC</div>
+                        <div><b>Bruno Castro</b><span>Estudante</span></div>
+                    </div>
+                </div>
+                <div class="testi">
+                    <p class="quote">"O curso de saúde mudou como recebo pacientes surdos no meu consultório."</p>
+                    <div class="testi-who">
+                        <div class="avatar" style="background:#FFC93C;width:40px;height:40px;color:#0B2545;">FR</div>
+                        <div><b>Dr. Felipe Rocha</b><span>Clínico geral</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="educadores">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow">Educadores</span>
+                    <h2>Quem constrói o conteúdo com a gente</h2>
+                </div>
+                <p>Professores surdos, intérpretes, advogadas e profissionais de saúde — todos com atuação real na
+                    língua.</p>
+            </div>
+            <div class="instr-grid">
+                <div class="instr-card">
+                    <div class="avatar" style="background:#2D7DD2;">DF</div>
+                    <h4>Diego Farias</h4>
+                    <span>Instrutor de Libras, fluente desde criança</span>
+                </div>
+                <div class="instr-card">
+                    <div class="avatar" style="background:#2B8CD6;">BF</div>
+                    <h4>Bianca Ferreira</h4>
+                    <span>Intérprete e formadora corporativa</span>
+                </div>
+                <div class="instr-card">
+                    <div class="avatar" style="background:#FFC93C;color:#0B2545;">HL</div>
+                    <h4>Heitor Lima</h4>
+                    <span>Professor surdo, pesquisador de cultura surda</span>
+                </div>
+                <div class="instr-card">
+                    <div class="avatar" style="background:#1B4F8C;">RA</div>
+                    <h4>Renata Alves</h4>
+                    <span>Advogada, especialista em acessibilidade</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="empresas">
+        <div class="wrap">
+            <div class="companies">
+                <div>
+                    <span class="eyebrow" style="color:var(--cream);opacity:.8;">Para empresas e escolas</span>
+                    <h3>Leve o Saber Libras para dentro da sua organização</h3>
+                    <p>Treinamentos fechados de Libras para atendimento, RH e equipes, com relatórios de progresso e
+                        acompanhamento dedicado.</p>
+                </div>
+                <a class="btn btn-primary" href="https://wa.me/5527995068369">Falar com a equipe comercial</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-final">
+        <div class="wrap">
+            <h2>Uma língua se aprende toda semana.<br>Receba sinais novos direto no seu e-mail.</h2>
+            <p>Cursos, vídeos e convites para rodas de conversa em Libras — sem spam.</p>
+            <form class="newsletter"
+                onsubmit="event.preventDefault();this.querySelector('button').textContent='Inscrito ✓';">
+                <input type="email" placeholder="seu@email.com" required>
+                <button type="submit" class="btn btn-primary">Quero receber</button>
+            </form>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contato-feedback">
+        <div class="wrap">
+            <div class="section-head">
+                <div>
+                    <span class="eyebrow" style="color:var(--terracotta);">Fale com a gente</span>
+                    <h2>Contato e sugestões</h2>
+                </div>
+                <p>Viu algo que pode melhorar? Tem uma ideia para o site? Deixe seu recado abaixo.</p>
+            </div>
+            <div class="contact-grid">
+                <div>
+                    <p style="color:var(--ink-soft);font-size:15px;line-height:1.7;margin:0 0 18px;">
+                        Seu feedback ajuda a melhorar o Saber Libras para toda a comunidade — alunos, professores surdos
+                        e visitantes.
+                        Respondemos todas as mensagens em até 2 dias úteis.
+                    </p>
+                    <p style="color:var(--ink-soft);font-size:14px;">
+                        <b style="color:var(--ink);">E-mail:</b> contato@saberlibras.com.br<br>
+                        <b style="color:var(--ink);">Redes sociais:</b> @saber_libras2026
+                    </p>
+                </div>
+                <div>
+                    <div class="contact-msg" id="contactMsg">Mensagem enviada — obrigado pelo seu feedback!</div>
+                    <form class="contact-form"
+                        onsubmit="event.preventDefault(); document.getElementById('contactMsg').style.display='block'; this.reset();">
+                        <input type="text" placeholder="Seu nome" required>
+                        <input type="email" placeholder="seu@email.com" required>
+                        <textarea placeholder="Sua sugestão, dúvida ou feedback..." required></textarea>
+                        <button type="submit" class="btn btn-primary" style="align-self:flex-start;">Enviar
+                            mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="wrap">
+            <div class="foot-grid">
+                <div>
+                    <div class="logo" style="margin-bottom:14px;">
+                        <img src="logo-saber-libras.png" width="40" height="40">
+                        Saber Libras
+                    </div>
+                    <p style="max-width:260px;font-size:13.5px;color:rgba(255,255,255,0.6);">Cursos de Libras online
+                        para pessoas, escolas e empresas em todo o Brasil.</p>
+                </div>
+                <div>
+                    <h5>Cursos</h5>
+                    <a href="catalogo.html">Fundamentos</a>
+                    <a href="catalogo.html">Empresas</a>
+                    <a href="catalogo.html">Saúde</a>
+                    <a href="catalogo.html">Direito</a>
+                </div>
+                <div>
+                    <h5>Empresa</h5>
+                    <a href="#">Sobre nós</a>
+                    <a href="#educadores">Educadores</a>
+                    <a href="#">Trabalhe conosco</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div>
+                    <h5>Contato</h5>
+                    <a href="#">contato@saberlibras.com.br</a>
+                    <a href="#">Central de ajuda</a>
+                    <div class="social">
+                        <a href="https://instagram.com/saber_libras2026" aria-label="Instagram"><img
+                                src="icons8-instagram-32.png"></a>
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="YouTube">▶</a>
+                    </div>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <span>© 2026 Saber Libras. Todos os direitos reservados.</span>
+                <span>Site conceitual, criado para fins do trabalho integrador.</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="sitejs.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz interativo — Saber Libras</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="quizcss.css">
+</head>
+
+<body>
+
+    <header class="nav">
+        <div class="wrap nav-inner">
+            <a class="logo" href="saber-libras.html">
+                <img src="logo-saber-libras.png" width="40" height="40">
+                Saber Libras
+            </a>
+            <div class="nav-cta" style="display:flex;gap:12px;align-items:center;">
+                <a class="btn btn-ghost-dark" href="login.html">Entrar</a>
+                <a class="btn btn-ghost-dark" href="catalogo.html">Ver catálogo</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="wrap back-row">
+        <a class="back-link" href="catalogo.html">← Voltar para o catálogo</a>
+    </div>
+
+    <div class="wrap">
+        <div class="course-hero" style="background:linear-gradient(135deg,#1B4F8C,#4A6079);">
+            <span class="tag">Interativo</span>
+            <h1>Quiz interativo</h1>
+            <p>Teste o que você já sabe sobre Libras com perguntas rápidas e descubra sua pontuação na hora.</p>
+            <div class="hero-meta"><span>4 perguntas</span><span>Todos os níveis</span><span>Online</span></div>
+        </div>
+    </div>
+
+    <div class="wrap content-grid">
+        <div>
+            <div class="block">
+                <h4 class="subhead">Sobre este quiz</h4>
+                <p>Teste o que você já sabe sobre Libras com 4 perguntas rápidas. No final, você vê sua pontuação na
+                    hora — sem cadastro, sem complicação.</p>
+            </div>
+            <div class="block">
+                <h4 class="subhead">Teste seus conhecimentos</h4>
+                <div class="quiz-card">
+                    <div class="quiz-progress" id="quizProgress">Pergunta 1 de 4</div>
+                    <div class="quiz-question" id="quizQuestion"></div>
+                    <div class="quiz-options" id="quizOptions"></div>
+                    <div class="quiz-result" id="quizResult">
+                        <h3 id="quizScoreTitle"></h3>
+                        <p id="quizScoreText"></p>
+                        <button class="btn btn-primary" onclick="restartQuiz()">Tentar novamente</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="side-card">
+                <div class="instr-row">
+                    <div class="avatar" style="background:#1B4F8C;">SL</div>
+                    <div>
+                        <b>Equipe Saber Libras</b>
+                        <span>Conteúdo educativo</span>
+                    </div>
+                </div>
+                <p class="bio">Este quiz foi criado pela equipe pedagógica do Saber Libras para ajudar você a descobrir
+                    por onde começar.</p>
+            </div>
+
+            <div class="side-card enroll-card">
+                <h4>Quer ir além?</h4>
+                <ul>
+                    <li>Cursos completos, no seu ritmo</li>
+                    <li>Certificado de conclusão</li>
+                    <li>Professores surdos e ouvintes</li>
+                    <li>Acesso à comunidade Saber Libras</li>
+                </ul>
+                <a class="btn btn-primary" href="catalogo.html" style="width:100%;justify-content:center;">Ver todos os
+                    cursos</a>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="wrap">© 2026 Saber Libras. Site conceitual, criado para fins do trabalho integrador.</div>
+    </footer>
+
+
+    <script src="quizjs.js"></script>
+
+</body>
+
+</html>

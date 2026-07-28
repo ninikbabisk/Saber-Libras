@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entrar — Saber Libras</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Work+Sans:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="logincss.css">
+</head>
+
+<body>
+
+  <header class="nav">
+    <a class="logo" href="saber-libras.html">
+      <img src="logo-saber-libras.png" width="40" height="40">
+      Saber Libras
+    </a>
+  </header>
+
+  <main>
+    <svg class="bg-roots" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice">
+      <path d="M400 620 V430" stroke="#FFC93C" stroke-width="2" opacity="0.25" />
+      <path d="M400 430 C 360 380 320 350 260 280" stroke="#FFC93C" stroke-width="2" fill="none" opacity="0.2" />
+      <path d="M400 430 C 400 360 400 320 400 240" stroke="#2B8CD6" stroke-width="2" fill="none" opacity="0.2" />
+      <path d="M400 430 C 440 380 480 350 540 280" stroke="#2D7DD2" stroke-width="2" fill="none" opacity="0.2" />
+    </svg>
+
+    <div class="login-card">
+      <span class="eyebrow">Área do aluno</span>
+      <h1>Bem-vinda de volta</h1>
+      <p class="sub">Entre com seus dados para continuar suas trilhas de Libras.</p>
+
+      <div class="form-msg" id="formMsg">Login recebido — em um site real, você seria redirecionado agora.</div>
+
+      <form id="loginForm" onsubmit="event.preventDefault(); document.getElementById('formMsg').style.display='block';">
+        <div class="field">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" required>
+        </div>
+        <div class="field">
+          <label for="password">Senha</label>
+          <input type="password" id="password" placeholder="••••••••" required>
+        </div>
+        <div class="row-between">
+          <label class="checkbox-row">
+            <input type="checkbox">
+            Lembrar de mim
+          </label>
+          <a class="forgot" href="esqueci.html">Esqueci minha senha</a>
+        </div>
+        <button type="submit" class="btn btn-primary">Entrar</button>
+      </form>
+
+      <div class="divider">ou</div>
+
+      <p class="signup-note">Ainda não tem conta? <a href="cadastro.html">Criar conta gratuita</a></p>
+      <a class="back-link" href="site.html">← Voltar para a página inicial</a>
+    </div>
+  </main>
+
+</body>
+
+</html>
